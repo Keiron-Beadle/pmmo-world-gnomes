@@ -1,0 +1,20 @@
+{
+  "field_limit": 20,
+  "generator": "meadow",
+  "meadow_seed": 77,
+  "grass_density": 60,
+  "scatter_count": 0,
+  "landscape": {
+    "grass": ["5c8f4a", "86b556", "b7cc62"],
+    "flowers": ["e8556b", "f6c445", "f4efe6"],
+    "trees": ["4f7d46", "6d9a4c", "c98a3f"],
+    "hills": ["7fae8a", "9cc3a0", "c9d9a8"]
+  },
+  "sky_color": "6db9e0",
+  "horizon_color": "ffe2ae",
+  "player_spawns": [
+    [-6, 8], [-2, 8], [2, 8], [6, 8], [-6, 10], [-2, 10], [2, 10], [6, 10],
+    [-6, 12], [-2, 12], [2, 12], [6, 12], [-6, 14], [-2, 14], [2, 14], [6, 14]
+  ],
+  "decorations": [{"visual": "shed", "x": 0, "z": -10}]
+}

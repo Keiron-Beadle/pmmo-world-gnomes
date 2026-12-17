@@ -1,0 +1,14 @@
+{
+  "name": "Gnome Man's Land",
+  "engine_version": 1,
+  "entry_map": "garden",
+  "max_players": 16,
+  "files": [
+    "hud.json",
+    "models/table.json",
+    "models/shed.json",
+    "scripts/shared/rules.luau",
+    "scripts/server/garden.luau",
+    "scripts/client/garden.luau"
+  ]
+}
